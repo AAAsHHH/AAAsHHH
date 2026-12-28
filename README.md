@@ -1,4 +1,4 @@
-# QMars R2
+# QMars
 
 A 2D pixel-art sandbox game built with **C++** and **raylib**, compiled to WebAssembly with Emscripten.
 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
